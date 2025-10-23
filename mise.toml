@@ -5,10 +5,12 @@ lua-language-server = "latest"
 [tasks.build]
 description = "Compile Fennel to Lua"
 run = "fennel --compile src/init.fnl > init.lua"
+dir = "EventIndicator"
 
 [tasks.watch]
 description = "Watch and rebuild on changes"
 run = "ls src/*.fnl | entr -c mise run build"
+dir = "EventIndicator"
 
 [tasks.install]
 description = "Install Spoon to Hammerspoon"
@@ -22,19 +24,24 @@ cp init.lua "$SPOON_DIR/"
 echo "Installed to $SPOON_DIR"
 echo "Add to init.lua: hs.loadSpoon('EventIndicator'):start()"
 """
+dir = "EventIndicator"
 
 [tasks.test-bell]
 description = "Test terminal bell event"
 run = "./client.sh bell"
+dir = "EventIndicator"
 
 [tasks.test-error]
 description = "Test error event"
 run = "./client.sh error"
+dir = "EventIndicator"
 
 [tasks.test-toggle]
 description = "Test toggle event"
 run = "./client.sh alert:on && sleep 2 && ./client.sh alert:off"
+dir = "EventIndicator"
 
 [tasks.fmt]
 description = "Format Fennel code"
 run = "fennel --plugin fnlfmt src/init.fnl > src/init.fnl.tmp && mv src/init.fnl.tmp src/init.fnl"
+dir = "EventIndicator"

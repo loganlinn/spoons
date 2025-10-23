@@ -1,3 +1,2 @@
-init.lua
-*.tmp
 .DS_Store
+*.tmp
