@@ -1,3 +1,5 @@
+# Compiled Lua (generated from Fennel)
 init.lua
-*.tmp
-.DS_Store
+
+# Fennel build artifacts
+*.fnl.tmp

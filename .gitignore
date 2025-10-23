@@ -1,2 +1,35 @@
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Compiled Lua (generated from Fennel)
+*.lua
+!**/src/**/*.lua
+
+# Fennel build artifacts
+*.fnl.tmp
+
+# mise
+.mise.local.toml
+.tool-versions.local
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.*.sw?
+
+# Claude Code
+.claude/
+
+# Logs
+*.log
+
+# Temporary files
 *.tmp
+.tmp/
+tmp/
